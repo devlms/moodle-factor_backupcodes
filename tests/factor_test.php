@@ -16,6 +16,7 @@
 
 namespace factor_backupcodes;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\factor_backupcodes\factor::class)]
 /**
  * Tests for backup codes.
  *
